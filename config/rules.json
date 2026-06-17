@@ -1,0 +1,9 @@
+{
+  "version": "V3-V4",
+  "modules": [
+    "structure_selector",
+    "hook_engine",
+    "evaluator",
+    "optimizer"
+  ]
+}
